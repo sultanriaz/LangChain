@@ -11,9 +11,7 @@ os.environ["LANGCHAIN_API_KEY"]=os.getenv("LANGCHAIN_API_KEY")
 prompt = ChatPromptTemplate.from_messages(
     [
         ("system" , " You are very intelligent super system that can answer questions so answer to each query") , 
-        ("user" , "Question:{question}")
-        
-        
+        ("user" , "Question:{question}")        
     ]
 )
 stm.title("LLAMA chatbot")
