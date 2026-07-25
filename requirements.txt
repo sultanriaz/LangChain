@@ -4,3 +4,6 @@ langchain-community
 langchain-openai
 langchain-anthropic
 langchain-google-genai
+langserve
+uvicorn
+fastapi
